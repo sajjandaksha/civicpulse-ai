@@ -1,0 +1,11 @@
+{
+  "name": "CivicPulse AI",
+  "description": "AI-powered civic intelligence and infrastructure prioritization platform turning multilingual citizen feedback into actionable governance decisions.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
+
